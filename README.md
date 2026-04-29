@@ -1,11 +1,11 @@
 # charge_indicator
 
-Indicador de carga orientado a monitorear estado o nivel de energía dentro de un sistema electrónico alimentado por batería o fuente DC.
+Indicador de carga basado en **LM3914**, pensado para visualizar de forma simple el nivel de batería o tensión mediante una barra de LEDs.
+
+## Propósito del proyecto
+Este proyecto sirve para monitorear visualmente el estado de carga de una batería o fuente DC, ofreciendo una referencia rápida del nivel disponible sin necesidad de instrumentación externa.
 
 ## Qué incluye
-- esquemáticos o archivos de diseño en KiCad
-- PCB o documentación asociada
-- base reutilizable para análisis, fabricación o mejora del proyecto
-
-## Propósito general
-Este repositorio busca concentrar el diseño de hardware del proyecto en un formato editable y reutilizable, facilitando pruebas, documentación y futuras iteraciones del circuito.
+- esquemático del indicador de carga
+- PCB en KiCad
+- base práctica para paneles, cargadores o sistemas alimentados por batería
